@@ -1,4 +1,4 @@
-# Ứng dụng control Home Assistant đơn giản của Smarthome Việt. 
+# Ứng dụng control HA đơn giản của Smarthome Việt. 
 
 Trạng thái: 90%
 
