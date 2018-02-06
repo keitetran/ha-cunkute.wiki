@@ -18,9 +18,11 @@ https://feathericons.com
 - Clone git này về máy `git clone https://github.com/keitetran/ha-cunkute.git`
 - Chạy lệnh `npm install` để cài gói node module
 - Chạy lệnh `npm run gulp build` để build các file plugin
+- Sửa ip và port của HA trong file config.js
 - Chạy lệnh `npm run gulp` để chạy app
 
 # Cài đặt trên raspi  
 - Clone git này về máy `git clone https://github.com/keitetran/ha-cunkute.git`
 - Chạy lệnh `npm install --production` để cài gói node module
+- Sửa ip và port của HA trong file config.js
 - Chạy lệnh `npm start` để chạy app
