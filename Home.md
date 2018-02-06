@@ -1,4 +1,4 @@
-# Ứng dụng control HA đơn giản của Smarthome Việt. 
+# App control HA đơn giản của Smarthome Việt. 
 
 Trạng thái: 90%
 
